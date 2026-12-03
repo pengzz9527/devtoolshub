@@ -182,6 +182,20 @@
       "zh_category": "数据库",
       "status": "published",
       "publish_date": "2026-11-17"
+    },
+    {
+      "id": 17,
+      "slug": "rust-toolchain-comparison",
+      "en_title": "Cargo vs Ruff vs Clippy vs rust-analyzer: Rust Toolchain Comparison (2026)",
+      "zh_title": "Cargo vs Ruff vs Clippy vs rust-analyzer：Rust 工具链对比（2026）",
+      "en_description": "Compare the official Rust toolchain (Cargo, Clippy, rust-analyzer) against Python-style standalone tools (Ruff, Pyright): versions, speed, lint quality, and why compiler-level checks hold up where advisory tooling doesn't.",
+      "zh_description": "对比 Rust 官方工具链（Cargo、Clippy、rust-analyzer）与 Python 系独立工具（Ruff、Pyright）：版本、速度、检查质量，以及为什么编译器级检查比旁路工具更可靠。",
+      "en_tags": ["Rust", "Cargo", "Ruff", "Clippy", "rust-analyzer", "Toolchain", "Comparison"],
+      "zh_tags": ["Rust", "Cargo", "Ruff", "Clippy", "rust-analyzer", "工具链", "对比"],
+      "en_category": "Developer Tools",
+      "zh_category": "开发者工具",
+      "status": "published",
+      "publish_date": "2026-12-03"
     }
   ]
 }
