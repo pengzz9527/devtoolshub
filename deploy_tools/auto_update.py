@@ -207,8 +207,11 @@ def update_stars_table(content: str, stars_dict: dict) -> str:
                 if line_start >= 0 and line_end > 0:
                     line = content[line_start:line_end]
                     if "|" in line and tool_name in line:
-                        # This line is a table row — replace star-like patterns
-                        star_match = re.search(r"(\d+)K", line)
+                        # Table row — replace star-like patterns. Capture an
+                        # optional trailing "+" in old_val so an already-updated
+                        # "195K+" cell is NOT re-matched as "195K" and have
+                        # another "+" appended on the next run.
+                        star_match = re.search(r"(\d+)K\+?", line)
                         if star_match:
                             old_val = star_match.group(0)
                             new_val = f"{data['stars_raw']//1000}K+"
@@ -242,9 +245,10 @@ def update_pricing_table(content: str, lang: str) -> tuple[str, bool]:
             new_str = f"最后更新：{new_date}"
         else:
             new_str = f"Last updated: {new_date}"
-        content = content.replace(old_str, new_str)
-        print(f"  ✅ 更新日期: {new_str}")
-        return content, True
+        new_content = content.replace(old_str, new_str)
+        changed = new_content != content
+        print(f"  ✅ 更新日期: {new_str}" if changed else f"  ℹ️  日期已是最新: {new_str}")
+        return new_content, changed
     return content, False
 
 

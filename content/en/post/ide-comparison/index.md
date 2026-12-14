@@ -24,7 +24,7 @@ This comparison evaluates each IDE across features, performance, pricing, ecosys
 | **Startup Time** | ~2–5 sec | ~3–6 sec | ~0.5 sec | ~3–8 sec |
 | **AI Integration** | Extensions (Copilot, etc.) | Native (built-in) | Extensions (Zed AI) | AI Assistant (paid add-on) |
 | **Multi-language** | ✅ Unlimited | ✅ Unlimited | ✅ Unlimited | ✅ Per-product |
-| **Plugin Ecosystem** | 195K++++++++++++++++++++++++++ extensions | VS Code extensions | Growing (native + extensions) | 200+ official plugins |
+| **Plugin Ecosystem** | 195K+ extensions | VS Code extensions | Growing (native + extensions) | 200+ official plugins |
 | **Remote Dev** | ✅ Remote SSH / Codespaces | ✅ Cursor Remote | ✅ Zed Cloud / SSH | ✅ Remote Development |
 | **Built-in Terminal** | ✅ | ✅ | ✅ | ✅ |
 | **Debugger** | ✅ Built-in | ✅ Built-in | ✅ Built-in | ✅ Built-in |
