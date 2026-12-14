@@ -229,7 +229,11 @@ def update_pricing_table(content: str, lang: str) -> tuple[str, bool]:
     date_str_zh = today.strftime("%Y 年 %m 月 %d 日")
 
     new_date = date_str_zh if lang == "zh" else date_str
-    old_date_pattern = r"Last updated: .*?(\d{4}|[A-Z])"
+    # Match the full "Last updated: ..." span (up to the closing * or end of line).
+    # Old bug: r"Last updated: .*?(\d{4}|[A-Z])" — non-greedy .*? matched 0 chars
+    # and [A-Z] grabbed only the FIRST letter of the month, so each run prepended
+    # a new date and silently truncated the old one, accumulating corrupted dates.
+    old_date_pattern = r"Last updated: [^*\n]*"
 
     match = re.search(old_date_pattern, content)
     if match:
