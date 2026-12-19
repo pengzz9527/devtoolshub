@@ -5,20 +5,13 @@
 > 全部发布完后可删除本文件。
 
 ## 已发布（历史）
+- frontend-testing-comparison（2026-12-19，calendar id 18）
 - rust-toolchain-comparison（2026-12-03，calendar id 17）
 - package-manager-comparison（2026-11-12，calendar id 15）
 
 ## 待发布选题
 
-### 1. 前端测试：Vitest vs Jest vs Playwright vs Cypress
-- **slug**: frontend-testing-comparison
-- **en_title**: Vitest vs Jest vs Playwright vs Cypress: Frontend Testing Comparison (2026)
-- **zh_title**: Vitest vs Jest vs Playwright vs Cypress：前端测试工具对比（2026）
-- **tags(en)**: ["Testing", "Vitest", "Jest", "Playwright", "Cypress", "Frontend", "Comparison"]
-- **tags(zh)**: ["测试", "Vitest", "Jest", "Playwright", "Cypress", "前端", "对比"]
-- **category**: Web Development
-
-### 2. Python 包管理：uv vs pip vs poetry vs Rye
+### 1. Python 包管理：uv vs pip vs poetry vs Rye
 - **slug**: python-package-manager-comparison
 - **en_title**: uv vs pip vs Poetry vs Rye: Python Package Manager Comparison (2026)
 - **zh_title**: uv vs pip vs Poetry vs Rye：Python 包管理工具对比（2026）
@@ -26,7 +19,7 @@
 - **tags(zh)**: ["Python", "uv", "pip", "Poetry", "Rye", "包管理", "对比"]
 - **category**: Web Development
 
-### 3. 终端工具：Warp vs iTerm2 vs Alacritty vs Ghostty vs Kitty
+### 2. 终端工具：Warp vs iTerm2 vs Alacritty vs Ghostty vs Kitty
 - **slug**: terminal-emulator-comparison
 - **en_title**: Warp vs iTerm2 vs Ghostty vs Alacritty vs Kitty: Terminal Emulator Comparison (2026)
 - **zh_title**: Warp vs iTerm2 vs Ghostty vs Alacritty vs Kitty：终端模拟器对比（2026）
@@ -34,7 +27,7 @@
 - **tags(zh)**: ["终端", "Warp", "iTerm2", "Ghostty", "Alacritty", "Kitty", "对比"]
 - **category**: Developer Tools
 
-### 4. 代码搜索/分析：ripgrep vs fd vs fzf vs ast-grep
+### 3. 代码搜索/分析：ripgrep vs fd vs fzf vs ast-grep
 - **slug**: code-search-comparison
 - **en_title**: ripgrep vs fd vs fzf vs ast-grep: Code Search & Analysis Tools (2026)
 - **zh_title**: ripgrep vs fd vs fzf vs ast-grep：代码搜索与分析工具对比（2026）
@@ -42,7 +35,7 @@
 - **tags(zh)**: ["ripgrep", "fd", "fzf", "ast-grep", "CLI", "对比"]
 - **category**: Developer Tools
 
-### 5. 数据库迁移工具：prisma vs alembic vs TypeORM vs SQLx
+### 4. 数据库迁移工具：prisma vs alembic vs TypeORM vs SQLx
 - **slug**: db-migration-comparison
 - **en_title**: Prisma vs Alembic vs TypeORM vs SQLx: Database Migration & ORM Comparison (2026)
 - **zh_title**: Prisma vs Alembic vs TypeORM vs SQLx：数据库迁移与 ORM 对比（2026）
@@ -50,7 +43,7 @@
 - **tags(zh)**: ["数据库", "Prisma", "Alembic", "TypeORM", "SQLx", "ORM", "迁移", "对比"]
 - **category**: Databases
 
-### 6. Web 服务器/网关：Caddy vs Nginx vs Traefik vs Envoy
+### 5. Web 服务器/网关：Caddy vs Nginx vs Traefik vs Envoy
 - **slug**: web-server-comparison
 - **en_title**: Caddy vs Nginx vs Traefik vs Envoy: Web Server & API Gateway Comparison (2026)
 - **zh_title**: Caddy vs Nginx vs Traefik vs Envoy：Web 服务器与 API 网关对比（2026）
@@ -58,7 +51,7 @@
 - **tags(zh)**: ["Caddy", "Nginx", "Traefik", "Envoy", "代理", "对比"]
 - **category**: DevOps
 
-### 7. 日志/可观测性：Loki vs Fluent Bit vs Vector vs OpenTelemetry
+### 6. 日志/可观测性：Loki vs Fluent Bit vs Vector vs OpenTelemetry
 - **slug**: logging-observability-comparison
 - **en_title**: Loki vs Fluent Bit vs Vector vs OpenTelemetry: Logging & Observability (2026)
 - **zh_title**: Loki vs Fluent Bit vs Vector vs OpenTelemetry：日志与可观测性工具对比（2026）
@@ -66,7 +59,7 @@
 - **tags(zh)**: ["日志", "Loki", "Fluent Bit", "Vector", "OpenTelemetry", "可观测性", "对比"]
 - **category**: DevOps
 
-### 8. 代码评审与静态分析：SonarQube vs CodeQL vs Semgrep vs golangci-lint
+### 7. 代码评审与静态分析：SonarQube vs CodeQL vs Semgrep vs golangci-lint
 - **slug**: code-review-sast-comparison
 - **en_title**: SonarQube vs CodeQL vs Semgrep vs golangci-lint: Code Review & SAST Comparison (2026)
 - **zh_title**: SonarQube vs CodeQL vs Semgrep vs golangci-lint：代码评审与静态分析对比（2026）

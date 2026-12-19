@@ -196,6 +196,20 @@
       "zh_category": "开发者工具",
       "status": "published",
       "publish_date": "2026-12-03"
+    },
+    {
+      "id": 18,
+      "slug": "frontend-testing-comparison",
+      "en_title": "Vitest vs Jest vs Playwright vs Cypress: Frontend Testing Comparison (2026)",
+      "zh_title": "Vitest vs Jest vs Playwright vs Cypress：前端测试工具对比（2026）",
+      "en_description": "Compare Vitest, Jest, Playwright, and Cypress for frontend testing in 2026: latest versions, GitHub stars, weekly downloads, real CI benchmarks, pricing, and which two tools to stack together.",
+      "zh_description": "对比 Vitest、Jest、Playwright 和 Cypress 四大前端测试工具：最新版本、GitHub Stars、周下载量、真实 CI 基准测试、价格与选型建议。",
+      "en_tags": ["Testing", "Vitest", "Jest", "Playwright", "Cypress", "Frontend", "Comparison"],
+      "zh_tags": ["测试", "Vitest", "Jest", "Playwright", "Cypress", "前端", "对比"],
+      "en_category": "Web Development",
+      "zh_category": "Web开发",
+      "status": "published",
+      "publish_date": "2026-12-19"
     }
   ]
 }
