@@ -210,6 +210,20 @@
       "zh_category": "Web开发",
       "status": "published",
       "publish_date": "2026-12-19"
+    },
+    {
+      "id": 19,
+      "slug": "python-package-manager-comparison",
+      "en_title": "uv vs pip vs Poetry vs Rye: Python Package Manager Comparison (2026)",
+      "zh_title": "uv vs pip vs Poetry vs Rye：Python 包管理工具对比（2026）",
+      "en_description": "Compare uv, pip, Poetry, and Rye for Python package management in 2026: latest versions, GitHub stars, PyPI download volumes, real install benchmarks, pricing, and which tool to adopt.",
+      "zh_description": "对比 uv、pip、Poetry 和 Rye 四大 Python 包管理工具：最新版本、GitHub Stars、PyPI 下载量、真实安装基准测试、价格与选型建议。",
+      "en_tags": ["Python", "uv", "pip", "Poetry", "Rye", "Package Manager", "Comparison"],
+      "zh_tags": ["Python", "uv", "pip", "Poetry", "Rye", "包管理", "对比"],
+      "en_category": "Web Development",
+      "zh_category": "Web开发",
+      "status": "published",
+      "publish_date": "2026-12-22"
     }
   ]
 }
