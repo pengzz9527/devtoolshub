@@ -224,6 +224,20 @@
       "zh_category": "Web开发",
       "status": "published",
       "publish_date": "2026-12-22"
+    },
+    {
+      "id": 20,
+      "slug": "terminal-emulator-comparison",
+      "en_title": "Warp vs iTerm2 vs Ghostty vs Alacritty vs Kitty: Terminal Emulator Comparison (2026)",
+      "zh_title": "Warp vs iTerm2 vs Ghostty vs Alacritty vs Kitty：终端模拟器对比（2026）",
+      "en_description": "Compare Warp, iTerm2, Ghostty, Alacritty, and Kitty for terminal emulation in 2026: latest versions, GitHub stars, platform support, pricing, real throughput and latency benchmarks, and which one to choose.",
+      "zh_description": "对比 Warp、iTerm2、Ghostty、Alacritty 和 Kitty 五大终端模拟器：最新版本、GitHub Stars、平台支持、价格、真实性能基准与选型建议。",
+      "en_tags": ["Terminal", "Warp", "iTerm2", "Ghostty", "Alacritty", "Kitty", "Comparison"],
+      "zh_tags": ["终端", "Warp", "iTerm2", "Ghostty", "Alacritty", "Kitty", "对比"],
+      "en_category": "Developer Tools",
+      "zh_category": "开发者工具",
+      "status": "published",
+      "publish_date": "2026-12-24"
     }
   ]
 }
