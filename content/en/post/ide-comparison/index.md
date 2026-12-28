@@ -198,4 +198,4 @@ There is no single "best" IDE — the right choice depends on your workflow, pro
 - [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/)
 - [Stack Overflow Developer Survey 2026](https://survey.stackoverflow.co/2026/)
 
-*Last updated: December 21, 2026*
+*Last updated: December 28, 2026*

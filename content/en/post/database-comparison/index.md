@@ -271,4 +271,4 @@ While the databases themselves are free, consider these additional costs:
 
 ---
 
-*Last updated: December 21, 2026*
+*Last updated: December 28, 2026*
