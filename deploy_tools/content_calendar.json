@@ -238,6 +238,20 @@
       "zh_category": "开发者工具",
       "status": "published",
       "publish_date": "2026-12-24"
+    },
+    {
+      "id": 21,
+      "slug": "code-search-comparison",
+      "en_title": "ripgrep vs fd vs fzf vs ast-grep: Code Search & Analysis Tools (2026)",
+      "zh_title": "ripgrep vs fd vs fzf vs ast-grep：代码搜索与分析工具对比（2026）",
+      "en_description": "Compare ripgrep, fd, fzf, and ast-grep — the four pillars of terminal code search. Features, pricing, performance, and which stack to build in 2026.",
+      "zh_description": "对比 ripgrep、fd、fzf 和 ast-grep 四大终端代码搜索工具。功能、价格、性能与选型建议（2026）。",
+      "en_tags": ["ripgrep", "fd", "fzf", "ast-grep", "CLI", "Comparison"],
+      "zh_tags": ["ripgrep", "fd", "fzf", "ast-grep", "CLI", "对比"],
+      "en_category": "Developer Tools",
+      "zh_category": "开发者工具",
+      "status": "published",
+      "publish_date": "2026-12-31"
     }
   ]
 }
