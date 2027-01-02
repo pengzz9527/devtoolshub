@@ -252,6 +252,20 @@
       "zh_category": "开发者工具",
       "status": "published",
       "publish_date": "2026-12-31"
+    },
+    {
+      "id": 22,
+      "slug": "db-migration-comparison",
+      "en_title": "Prisma vs Alembic vs TypeORM vs SQLx: Database Migration & ORM Comparison (2026)",
+      "zh_title": "Prisma vs Alembic vs TypeORM vs SQLx：数据库迁移与 ORM 对比（2026）",
+      "en_description": "Compare Prisma, Alembic, TypeORM, and SQLx — four very different answers to 'how do I change my database schema?'. Migration models, features, pricing, performance, and which one to pick.",
+      "zh_description": "对比 Prisma、Alembic、TypeORM 和 SQLx——四种回答'如何演进数据库 schema'的方式。迁移模型、功能、价格、性能与选型建议（2026）。",
+      "en_tags": ["Database", "Prisma", "Alembic", "TypeORM", "SQLx", "ORM", "Migration", "Comparison"],
+      "zh_tags": ["数据库", "Prisma", "Alembic", "TypeORM", "SQLx", "ORM", "迁移", "对比"],
+      "en_category": "Databases",
+      "zh_category": "数据库",
+      "status": "published",
+      "publish_date": "2027-01-02"
     }
   ]
 }

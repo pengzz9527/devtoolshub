@@ -5,6 +5,7 @@
 > 全部发布完后可删除本文件。
 
 ## 已发布（历史）
+- db-migration-comparison（2027-01-02，calendar id 22）
 - code-search-comparison（2026-12-31，calendar id 21）
 - terminal-emulator-comparison（2026-12-24，calendar id 20）
 - python-package-manager-comparison（2026-12-22，calendar id 19）
@@ -14,15 +15,7 @@
 
 ## 待发布选题
 
-### 1. 数据库迁移工具：prisma vs alembic vs TypeORM vs SQLx
-- **slug**: db-migration-comparison
-- **en_title**: Prisma vs Alembic vs TypeORM vs SQLx: Database Migration & ORM Comparison (2026)
-- **zh_title**: Prisma vs Alembic vs TypeORM vs SQLx：数据库迁移与 ORM 对比（2026）
-- **tags(en)**: ["Database", "Prisma", "Alembic", "TypeORM", "SQLx", "ORM", "Migration", "Comparison"]
-- **tags(zh)**: ["数据库", "Prisma", "Alembic", "TypeORM", "SQLx", "ORM", "迁移", "对比"]
-- **category**: Databases
-
-### 2. Web 服务器/网关：Caddy vs Nginx vs Traefik vs Envoy
+### 1. Web 服务器/网关：Caddy vs Nginx vs Traefik vs Envoy
 - **slug**: web-server-comparison
 - **en_title**: Caddy vs Nginx vs Traefik vs Envoy: Web Server & API Gateway Comparison (2026)
 - **zh_title**: Caddy vs Nginx vs Traefik vs Envoy：Web 服务器与 API 网关对比（2026）
@@ -30,7 +23,7 @@
 - **tags(zh)**: ["Caddy", "Nginx", "Traefik", "Envoy", "代理", "对比"]
 - **category**: DevOps
 
-### 3. 日志/可观测性：Loki vs Fluent Bit vs Vector vs OpenTelemetry
+### 2. 日志/可观测性：Loki vs Fluent Bit vs Vector vs OpenTelemetry
 - **slug**: logging-observability-comparison
 - **en_title**: Loki vs Fluent Bit vs Vector vs OpenTelemetry: Logging & Observability (2026)
 - **zh_title**: Loki vs Fluent Bit vs Vector vs OpenTelemetry：日志与可观测性工具对比（2026）
@@ -38,7 +31,7 @@
 - **tags(zh)**: ["日志", "Loki", "Fluent Bit", "Vector", "OpenTelemetry", "可观测性", "对比"]
 - **category**: DevOps
 
-### 4. 代码评审与静态分析：SonarQube vs CodeQL vs Semgrep vs golangci-lint
+### 3. 代码评审与静态分析：SonarQube vs CodeQL vs Semgrep vs golangci-lint
 - **slug**: code-review-sast-comparison
 - **en_title**: SonarQube vs CodeQL vs Semgrep vs golangci-lint: Code Review & SAST Comparison (2026)
 - **zh_title**: SonarQube vs CodeQL vs Semgrep vs golangci-lint：代码评审与静态分析对比（2026）
